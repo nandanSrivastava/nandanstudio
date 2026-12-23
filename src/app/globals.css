@@ -38,6 +38,12 @@ body {
   font-family: var(--font-sans);
 }
 
+/* Card maker and site header: one Hindi + Latin face throughout. */
+.card-ui,
+header {
+  font-family: var(--font-mukta), system-ui, sans-serif;
+}
+
 /* Surface used for cards and panels. Solid, lightly bordered, soft shadow. */
 .glass {
   background: var(--card);
